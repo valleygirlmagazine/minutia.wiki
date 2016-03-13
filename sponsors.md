@@ -6,4 +6,4 @@ Basic Directory:
 * [Ethos](https://github.com/valleygirlmagazine/minutia/wiki/ethos)
 * [Rules](https://github.com/valleygirlmagazine/minutia/wiki/rules)
 * [Contributor List](https://github.com/valleygirlmagazine/minutia/wiki/contributors)
-* Sponsor List
+* [Sponsor List](https://github.com/valleygirlmagazine/minutia/wiki/sponsors)
