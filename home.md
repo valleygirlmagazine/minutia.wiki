@@ -1,4 +1,4 @@
-Valley Girl Magazine is a crowd-sourced, quarterly print magazine. The first issue will come out on June 1, 2016. Content will be suggested and voted upon in repositories for each issue. The minutia repository is for establishing ground rules for Valley Girls and building culture.
+Valley Girl Magazine is a crowd-sourced, quarterly print magazine. The first issue will come out on September 1, 2016. Content will be suggested and voted upon in repositories for each issue. The minutia repository is for establishing ground rules for Valley Girls and building culture.
 
 To learn more, navigate around minutia.
 
